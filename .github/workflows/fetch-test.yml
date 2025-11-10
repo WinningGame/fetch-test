@@ -1,0 +1,13 @@
+name: Fetch Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch API
+        run: |
+          echo "Requesting https://api.powerfulstudio.xyz/datastores/rebirth-champions-ultimate/exist/tutel:2"
+          curl -v "https://api.powerfulstudio.xyz/datastores/rebirth-champions-ultimate/exist/tutel:2"
